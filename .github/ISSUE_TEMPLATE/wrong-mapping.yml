@@ -1,0 +1,56 @@
+name: Wrong mapping
+description: Report a chapter, volume or date on arcalmanac.com that does not match a reliable source.
+title: "Wrong mapping: "
+labels: ["wrong-mapping"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when the site matches an anime, manga or book to the wrong arc, chapter, volume or date.
+
+        Please cite a reliable source: a publisher or official anime page, Anime News Network, a Wikipedia list with citations, or a series wiki. Do not link fan translations, scan sites or download sites.
+  - type: input
+    id: series
+    attributes:
+      label: Series
+      placeholder: Sword Art Online
+    validations:
+      required: true
+  - type: input
+    id: work
+    attributes:
+      label: Which season, book or format
+      placeholder: Season 1 of the anime, light novel volume 3, or the web novel
+    validations:
+      required: true
+  - type: textarea
+    id: site-says
+    attributes:
+      label: What the site says
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link, or the book, volume and chapter.
+    validations:
+      required: true
+  - type: checkboxes
+    id: spoiler
+    attributes:
+      label: Spoilers
+      options:
+        - label: This report contains spoilers
+  - type: input
+    id: page-url
+    attributes:
+      label: Page on the site
+      description: Optional.
+      placeholder: https://arcalmanac.com/
